@@ -1,0 +1,13 @@
+.env
+# macOS
+.DS_Store
+
+# 도구 출력물
+graphify-out/
+.ipynb_checkpoints/
+__pycache__/
+
+# API 수집 중간 파일 (최종 결과는 youth_game_providers_new.json)
+content/data/youth_game_providers_checkpoint.json
+content/data/youth_game_providers_checkpoint.json.tmp
+content/data/youth_game_providers_all.json
